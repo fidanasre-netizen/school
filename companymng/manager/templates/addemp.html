@@ -1,0 +1,13 @@
+{% extends 'navTemplate.html' %}
+
+{% block nav %}
+
+<h3>Add Employee Details</h3>
+<form action="" method="post">
+    {% csrf_token %}
+    <table>
+        {{empform.as_table}}
+    </table>
+    <button class="btn btn-success">Save</button>
+</form>
+{% endblock %}

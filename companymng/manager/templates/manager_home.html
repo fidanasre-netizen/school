@@ -1,0 +1,30 @@
+{% extends 'navtemplate.html' %}
+{% block nav %}
+
+    
+
+    <h1 class="text-center text-primary">Manager's Home</h1>
+    {% if messages %}
+    {% for i in messages %}
+        {% if i.level == DEFAULT_MESSAGE_LEVELS.SUCCESS %}
+        <div class="alert alert-success">
+            <h4>{{i}}</h4>
+        </div>
+        {% endif %}
+
+        <!-- {% if i.level == DEFAULT_MESSAGE_LEVELS.INFO %}
+        <div class="alert alert-info">
+            <h4>{{i}}</h4>
+        </div>
+        {% endif %} -->
+        
+        {% if i.level == DEFAULT_MESSAGE_LEVELS.DANGER %}
+        <div class="alert alert-danger">
+            <h4>{{i}}</h4>
+        </div>
+        {% endif %}
+    {% endfor %}
+    {% endif %}
+
+
+ {% endblock %}

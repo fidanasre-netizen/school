@@ -1,0 +1,17 @@
+{% extends 'navTemplate.html' %}
+
+{% block nav %}
+        <h1>Add Task </h1>
+
+
+        <form action="" method="post">
+            {% csrf_token %}
+            <table>
+                {{Taskform.as_table}}
+            </table>
+            <button class="btn btn-danger">Save</button>
+
+
+        </form>
+
+{% endblock %}

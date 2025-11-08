@@ -1,0 +1,27 @@
+{% extends 'navTemplate.html' %}
+{% block nav %}
+        <h1>Task</h1> 
+      <div class="d-flex justify-content-center align-items-center" style="height: 40vh;">
+        <div class="w-50 border border-3 border-dark p-5">
+            <table class="table">
+                <tr>
+                    <th>Title</th>
+                    <td>{{data.title}}</td>
+                </tr>
+                <tr>
+                    <th>Description</th>
+                    <td>{{data.description}}</td>
+                </tr>
+                <tr>
+                    <th>Date</th>
+                    <td>{{data.date}}</td>
+                </tr>
+                
+
+            </table>
+        </div>
+      </div>
+
+      
+       
+{% endblock %}
